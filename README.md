@@ -19,4 +19,4 @@ I've authored **12 merged pull requests across 11 upstream open-source projects*
 
 ---
 
-open to remote full-time roles, paid internships, and contract work. [Portfolio](https://ryanakmall.is-a.dev) · [Email me](mailto:ryan@nylo.me)
+open for remote work. [Portfolio](https://ryanakmall.is-a.dev) · [Email me](mailto:ryan@nylo.me)
