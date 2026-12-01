@@ -1,4 +1,4 @@
-# Hey, I'm Ryan 👋
+## Hey, I'm Ryan 👋
 
 A full-stack developer from Aceh, Indonesia. I work on both sides of the loading spinner.
 
@@ -6,12 +6,13 @@ I work mostly with **TypeScript, React, Node.js, and PostgreSQL**.
 
 
 
-## My Work
+### My Work
 
 - **[FlowDesk](https://flowdesk.nylo.me)** — A shared WhatsApp inbox backed by a PostgreSQL message pipeline. It drafts replies from a knowledge base with pgvector and handles duplicate inbound webhooks.
 - **[Wabrix](https://wabrix.nylo.me)** — A WhatsApp support app built with Next.js, Convex, Clerk, and Cloudflare Workers. It drafts replies from a team's knowledge base and supports operator handoff.
 - **[Deadbolt](https://deadbolt.nylo.me)** — A collaborative workflow engine built with Go and PostgreSQL, featuring worker coordination, lease-based execution, and failure recovery.
-## My Contributions
+
+### My Contributions
 
 I've authored **12 merged pull requests across 11 upstream open-source projects**.
 
